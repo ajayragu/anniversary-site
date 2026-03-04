@@ -4,70 +4,64 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Happy 2nd Anniversary!</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+          integrity="sha384-M5eYf0qTDh+uyD6kzNRp+LFIgQazatOPJe+DGUH5Gx1zWWcDZ+Sas+X74BY1/EjF"
+          crossorigin="anonymous">
     <link rel="stylesheet" href="styles.css">
 </head>
 
-<!-- https://ajayragu.github.io/anniversary-site/ -->
- 
 <body>
-    <div class="container">
+    <div class="overlay"></div>
+    <div class="container py-5 text-center text-white">
+        <!-- HOME SECTION -->
+        <div id="home-section">
+            <h1>Happy 2nd Anniversary, My Love! ❤️</h1>
+            <p class="lead">Two wonderful years filled with love, laughter, and unforgettable moments. Here's to many more!</p>
 
-    <h1>Happy 2nd Anniversary, My Love! ❤️</h1>
+            <div class="hearts my-4">
+                <div class="heart">❤️</div>
+                <div class="heart">💖</div>
+                <div class="heart">💕</div>
+            </div>
 
-    <p>Two wonderful years filled with love, laughter, and unforgettable moments. Here's to many more!</p>
+            <div class="btn-group mb-4">
+                <button id="showMemories" class="btn btn-light btn-lg m-2">📸 Our Memories</button>
+                <button id="showVideo" class="btn btn-light btn-lg m-2">🎥 Play Video</button>
+            </div>
 
-    
+            <div class="message my-4">
+                <p id="loveMessage" class="message-text">Click here to reveal a special message ✨</p>
+            </div>
+        </div>
 
-    <div class="hearts">
+        <!-- GALLERY SECTION -->
+        <div id="memories-section" class="d-none">
+            <button class="back-btn btn btn-secondary mb-3">← Back to Home</button>
+            <h2 class="mb-4">Our Beautiful Memories</h2>
+            <div id="galleryGrid" class="row"></div>
+        </div>
 
-        <div class="heart">❤️</div>
-
-        <div class="heart">💖</div>
-
-        <div class="heart">💕</div>
-
+        <!-- VIDEO SECTION -->
+        <div id="video-section" class="d-none">
+            <button class="back-btn btn btn-secondary mb-3">← Back to Home</button>
+            <h2 class="mb-4">A Special Video For You</h2>
+            <div class="video-container">
+                <video id="specialVideo" class="video" controls>
+                    <source src="assets/12.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
     </div>
 
-    
-
-    <div class="gallery">
-
-        <h2>Our Memories</h2>
-
-        <img src="assets/1.jpg" alt="Memory 1" class="photo">
-
-        <img src="assets/2.jpg" alt="Memory 2" class="photo">
-
-        <!-- Add more photos -->
-
-    </div>
-
-    
-
-    <div class="video-section">
-
-        <h2>A Special Video</h2>
-
-        <video controls class="video">
-
-            <source src="assets/336603_medium.mp4" type="video/mp4">
-
-            Your browser does not support the video tag.
-
-        </video>
-
-    </div>
-
-    
-
-    <div class="message">
-
-        <p id="loveMessage">Click here to reveal a special message</p>
-
-    </div>
-
-</div>
-
-<script src="script.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+            crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+            crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
+            crossorigin="anonymous"></script>
+    <script src="script.js"></script>
 </body>
 </html>
