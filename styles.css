@@ -1,0 +1,50 @@
+/* Basic layout and romantic style */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #ffeef8;
+  color: #333;
+  text-align: center;
+}
+.container {
+  padding: 20px;
+}
+.hearts {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 2rem;
+  animation: float 3s infinite ease-in-out;
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+.gallery {
+  margin: 20px auto;
+  max-width: 600px;
+}
+.gallery .photo {
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+.video {
+  max-width: 600px;
+  width: 100%;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+.message {
+  margin-top: 30px;
+}
+.message #loveMessage {
+  cursor: pointer;
+  color: #c0392b;
+  font-weight: bold;
+}
+.hidden {
+  display: none;
+}
