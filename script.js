@@ -43,13 +43,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Create image
       const img = document.createElement('img');
-      img.src = `assets/${imageName}`;
+      img.src = `assests/${imageName}`;
       img.alt = `Memory ${index + 1}`;
       img.loading = 'lazy'; // Lazy load for performance
 
       // Handle image load error
       img.onerror = function() {
-        console.warn(`Image failed to load: assets/${imageName}`);
+        console.warn(`Image failed to load: assests/${imageName}`);
         galleryItem.style.opacity = '0.5';
         galleryItem.title = 'Image not found';
       };
@@ -70,3 +70,4 @@ document.addEventListener('DOMContentLoaded', () => {
 
   populateGallery();
 });
+
