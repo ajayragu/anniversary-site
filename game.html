@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Game</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+          integrity="sha384-M5eYf0qTDh+uyD6kzNRp+LFIgQazatOPJe+DGUH5Gx1zWWcDZ+Sas+X74BY1/EjF"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="game-bg" style="background: url('assets/bg_poster.png') no-repeat center center fixed; background-size: cover;">
+    <div class="game-overlay"></div>
+    <div class="container py-5 text-center">
+        <div class="mt-5">
+            <button class="btn memories-btn" onclick="window.location.href='video.html'">Back to Video 🎥</button>
+        </div>
+
+        <h2 class="text-white mb-4 game-title">Our Love Game 💕</h2>
+
+        <div class="game-container">
+            <div id="questionContainer" class="question-card">
+                <h3 id="questionText" class="question-text">Loading question...</h3>
+                <div id="optionsContainer" class="options mt-4">
+                    <!-- Options will be dynamically added here -->
+                </div>
+            </div>
+
+            <div id="gameOver" class="result-card mt-4" style="display: none;">
+                <p class="anniversary-message">
+                    Every laugh, every small fight, every memory with you has made my life more beautiful.<br><br>
+                    If life gives me a thousand choices, I will still choose you every single time. Thank you for being my love, my happiness, and my favorite person in this world.<br><br>
+                    Happy Anniversary, my love. I'm lucky to have you, today and always. 💖
+                </p>
+                <button class="btn restart-btn" onclick="window.location.href='memories.html'">Back to memories 💖</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+            crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+            crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
+            crossorigin="anonymous"></script>
+    <script src="game.js"></script>
+</body>
+</html>

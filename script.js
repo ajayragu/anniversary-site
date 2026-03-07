@@ -2,7 +2,6 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   // === GALLERY POPULATION ===
-  // List of image files in assets/images/AjSne folder
   const galleryImages = [
     'BHA_5160.JPG',
     'BHA_5189.JPG',
@@ -50,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Handle image load error
       img.onerror = function() {
-        console.warn(`Image failed to load: assets/images/AjSne/${imageName}`);
+        console.warn(`Image failed to load: assets/${imageName}`);
         galleryItem.style.opacity = '0.5';
         galleryItem.title = 'Image not found';
       };
@@ -70,29 +69,4 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   populateGallery();
-
-  // === LOVE LETTER TOGGLE ===
-  const loveLetterBtn = document.getElementById('loveLetterBtn');
-  if (loveLetterBtn) {
-    loveLetterBtn.addEventListener('click', () => {
-      $('#loveLetterModal').modal('toggle');
-    });
-  }
-
-  // === BACK BUTTON ===
-  const backBtn = document.querySelector('.back-btn');
-  if (backBtn) {
-    backBtn.addEventListener('click', () => {
-      window.location.href = 'index.html';
-    });
-  }
-
-  // === VIDEO AUTO-PLAY (if on video page) ===
-  const specialVideo = document.getElementById('specialVideo');
-  if (specialVideo) {
-    // Ensure video plays when page loads
-    specialVideo.play().catch(e => {
-      console.log('Video autoplay failed, user interaction required:', e);
-    });
-  }
 });

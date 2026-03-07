@@ -12,38 +12,34 @@
 </head>
 <body class="memories-bg" style="background: url('assets/bg_gif2.gif') no-repeat center center fixed; background-size: cover;">
     <div class="memories-overlay"></div>
-    <div class="back-btn-container">
-        <button class="btn back-btn" onclick="window.location.href='index.html'">← Back</button>
-    </div>
     <div class="container py-5">
+
         <!-- Love Letter Modal -->
-        <div class="modal fade" id="loveLetterModal" tabindex="-1" role="dialog" aria-labelledby="loveLetterModalLabel" aria-hidden="true">
+        <div class="modal fade" id="loveLetterModal" tabindex="-1" role="dialog" aria-labelledby="loveLetterModalLabel">
             <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
-                <div class="modal-content love-letter-card">
-                    <div class="modal-header">
-                        <h5 class="modal-title" id="loveLetterModalLabel">My Love Letter to You 💌</h5>
+                <div class="modal-content love-letter-card" style="background-image: url('assets/BHA_5160.JPG'); background-size: cover; background-position: center;">
+                    <div class="modal-header" style="background: rgba(255, 228, 225, 0.95);">
+                        <h5 class="modal-title love-letter-title" id="loveLetterModalLabel">My Love Letter to You 💌</h5>
                     </div>
-                    <div class="modal-body">
-                        <p>My dearest love,</p>
-                        <p>Two years ago, you walked into my life and everything changed. Your smile became my sunrise, your laughter my favorite melody, and your love my greatest treasure.</p>
-                        <p>Every moment with you is a memory I cherish forever. You are my peace, my joy, and the most beautiful part of my life. Thank you for loving me, for being my forever, and for making every day brighter.</p>
-                        <p>Happy 2nd Anniversary, my love. Here's to many more years of happiness together. ❤️</p>
-                        <p>Forever yours,</p>
-                        <p>Ajay</p>
+                    <div class="modal-body love-letter-body" style="max-height: 70vh; overflow-y: auto;">
+                        <p class="love-letter-text">My dearest love,</p>
+                        <p class="love-letter-text">Two years ago, you walked into my life and everything changed. Your smile became my sunrise, your laughter my favorite melody, and your love my greatest treasure.</p>
+                        <p class="love-letter-text">Every moment with you is a memory I cherish forever. You are my peace, my joy, and the most beautiful part of my life. Thank you for loving me, for being my forever, and for making every day brighter.</p>
+                        <p class="love-letter-text">Happy 2nd Anniversary, my love. Here's to many more years of happiness together. ❤️</p>
+                        <p class="love-letter-text">Forever yours,</p>
+                        <p class="love-letter-text">Ajay 💕</p>
                     </div>
                 </div>
             </div>
         </div>
 
-        <div class="text-center text-white">
-            <button class="btn love-letter-btn" id="loveLetterBtn">Click to Read My Love Letter 💌</button>
-        </div>
 
-        <h2 class="text-center text-white mb-4">Our Beautiful Memories</h2>
+
+        <h2 class="text-center text-white mb-4 memories-title">Our Beautiful Memories</h2>
         <div id="galleryGrid" class="row justify-content-center"></div>
 
         <div class="text-center mt-5">
-            <button class="btn video-btn" onclick="window.location.href='video.html'">Watch Our Special Video 🎥</button>
+            <button class="btn love-letter-btn" onclick="window.location.href='video.html'">Watch Our Special Video 🎥</button>
         </div>
     </div>
 
