@@ -3,56 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Happy 2nd Anniversary!</title>
+    <title>Happy 2nd Year Love Anniversary</title>
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
           integrity="sha384-M5eYf0qTDh+uyD6kzNRp+LFIgQazatOPJe+DGUH5Gx1zWWcDZ+Sas+X74BY1/EjF"
           crossorigin="anonymous">
     <link rel="stylesheet" href="styles.css">
 </head>
-
-<body>
-    <div class="overlay"></div>
-    <div class="container py-5 text-center text-white">
-        <!-- HOME SECTION -->
-        <div id="home-section">
-            <h1>Happy 2nd Anniversary, My Love! ❤️</h1>
-            <p class="lead">Two wonderful years filled with love, laughter, and unforgettable moments. Here's to many more!</p>
-
-            <div class="hearts my-4">
-                <div class="heart">❤️</div>
-                <div class="heart">💖</div>
-                <div class="heart">💕</div>
-            </div>
-
-            <div class="btn-group mb-4">
-                <button id="showMemories" class="btn btn-light btn-lg m-2">📸 Our Memories</button>
-                <button id="showVideo" class="btn btn-light btn-lg m-2">🎥 Play Video</button>
-            </div>
-
-            <div class="message my-4">
-                <p id="loveMessage" class="message-text">Click here to reveal a special message ✨</p>
-            </div>
-        </div>
-
-        <!-- GALLERY SECTION -->
-        <div id="memories-section" class="d-none">
-            <button class="back-btn btn btn-secondary mb-3">← Back to Home</button>
-            <h2 class="mb-4">Our Beautiful Memories</h2>
-            <div id="galleryGrid" class="row"></div>
-        </div>
-
-        <!-- VIDEO SECTION -->
-        <div id="video-section" class="d-none">
-            <button class="back-btn btn btn-secondary mb-3">← Back to Home</button>
-            <h2 class="mb-4">A Special Video For You</h2>
-            <div class="video-container">
-                <video id="specialVideo" class="video" controls>
-                    <source src="assets/12.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
-                </video>
-            </div>
-        </div>
+<body class="welcome-bg" style="background: url('assets/bg_Poster.png') no-repeat center center fixed; background-size: cover;">
+    <div class="welcome-overlay"></div>
+    <div class="welcome-content">
+        <h1 class="welcome-title">Happy 2nd Year Love Anniversary ❤️</h1>
+        <p class="welcome-subtitle">Two years of love, memories, laughter, and forever to go.</p>
+        <button class="btn welcome-btn" onclick="window.location.href='memories.html'">Let's Begin 💌</button>
     </div>
 
     <!-- Bootstrap JS -->

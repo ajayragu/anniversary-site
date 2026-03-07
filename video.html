@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Special Video</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+          integrity="sha384-M5eYf0qTDh+uyD6kzNRp+LFIgQazatOPJe+DGUH5Gx1zWWcDZ+Sas+X74BY1/EjF"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="video-bg" style="background: url('assets/bg_gif.gif') no-repeat center center fixed; background-size: cover;">
+    <div class="video-overlay"></div>
+    <div class="back-btn-container">
+        <button class="btn back-btn" onclick="window.location.href='index.html'">← Back</button>
+    </div>
+    <div class="container py-5 text-center">
+        <h2 class="text-white mb-4">Our Special Video 🎥</h2>
+        <div class="video-container">
+            <video id="specialVideo" class="video" controls autoplay>
+                <source src="assets/VID-20251221-WA0003.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="mt-5">
+            <button class="btn memories-btn" onclick="window.location.href='memories.html'">Back to Memories ❤️</button>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+            crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+            crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
+            crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>

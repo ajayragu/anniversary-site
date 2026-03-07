@@ -1,82 +1,31 @@
 // JavaScript for interactive behavior
 
 document.addEventListener('DOMContentLoaded', () => {
-  // === SPECIAL MESSAGE ===
-  const loveMessage = document.getElementById('loveMessage');
-  if (loveMessage) {
-    loveMessage.addEventListener('click', () => {
-      loveMessage.textContent = "You are my everything. Happy Anniversary! 💖";
-      loveMessage.style.color = '#ffeb3b';
-      loveMessage.style.transform = 'scale(1.1)';
-    });
-  }
-
-  // === SECTION NAVIGATION ===
-  const homeSection = document.getElementById('home-section');
-  const memoriesSection = document.getElementById('memories-section');
-  const videoSection = document.getElementById('video-section');
-  
-  const showMemoriesBtn = document.getElementById('showMemories');
-  const showVideoBtn = document.getElementById('showVideo');
-  const backButtons = document.querySelectorAll('.back-btn');
-  const specialVideo = document.getElementById('specialVideo');
-
-  // Function to show specific section
-  function showSection(sectionToShow) {
-    // Hide all sections
-    homeSection.classList.add('d-none');
-    memoriesSection.classList.add('d-none');
-    videoSection.classList.add('d-none');
-    
-    // Show selected section
-    sectionToShow.classList.remove('d-none');
-  }
-
-  // Show memories gallery
-  if (showMemoriesBtn) {
-    showMemoriesBtn.addEventListener('click', () => {
-      showSection(memoriesSection);
-    });
-  }
-
-  // Show video section
-  if (showVideoBtn) {
-    showVideoBtn.addEventListener('click', () => {
-      showSection(videoSection);
-      if (specialVideo) {
-        specialVideo.play();
-      }
-    });
-  }
-
-  // Back to home button
-  backButtons.forEach(btn => {
-    btn.addEventListener('click', () => {
-      showSection(homeSection);
-      if (specialVideo) {
-        specialVideo.pause();
-        specialVideo.currentTime = 0;
-      }
-    });
-  });
-
   // === GALLERY POPULATION ===
-  // List of image files in assets folder - UPDATE THIS ARRAY WITH YOUR IMAGE NAMES
+  // List of image files in assets/images/AjSne folder
   const galleryImages = [
-    '1.jpg',
-    '2.jpg',
-    '3.jpg',
-    '4.jpg',
-    '5.jpg',
-    '6.jpg',
-    '7.jpg',
-    '8.jpg',
-    '9.jpg',
-    'IMG-20251128-WA0001.jpg',
-    'IMG-20251211-WA0023.jpg',
-    'IMG-20251211-WA0026.jpg'
-    // Add more image filenames here as needed
-    // Example: 'IMG_4035.jpg', 'photo1.jpg', etc.
+    'BHA_5160.JPG',
+    'BHA_5189.JPG',
+    'BHA_5229.JPG',
+    'BHA_5324.JPG',
+    'coal.JPG',
+    'Copy.jpg',
+    'hair.jpg',
+    'IMG-20251211-WA0010.jpg',
+    'IMG_0658.JPG',
+    'IMG_20260302_105730.jpg',
+    'IMG_2040.jpg',
+    'IMG_2099.jpg',
+    'IMG_2323.jpg',
+    'IMG_3972.jpg',
+    'IMG_4250.jpg',
+    'IMG_4405.jpg',
+    'IMG_4414.jpg',
+    'IMG_4425.jpg',
+    'room1.jpg',
+    'room2.jpg',
+    'room3.jpg',
+    'us1.jpg'
   ];
 
   // Populate gallery grid
@@ -85,29 +34,35 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!galleryGrid) return;
 
     galleryImages.forEach((imageName, index) => {
-      // Create column
+      // Create column for Bootstrap grid
       const col = document.createElement('div');
       col.className = 'col-sm-6 col-md-4 col-lg-3';
-      
+
       // Create gallery item
       const galleryItem = document.createElement('div');
       galleryItem.className = 'gallery-item';
-      
+
       // Create image
       const img = document.createElement('img');
       img.src = `assets/${imageName}`;
       img.alt = `Memory ${index + 1}`;
-      img.style.width = '100%';
-      img.style.height = '100%';
-      img.style.objectFit = 'cover';
-      
+      img.loading = 'lazy'; // Lazy load for performance
+
       // Handle image load error
       img.onerror = function() {
-        console.warn(`Image failed to load: assets/${imageName}`);
+        console.warn(`Image failed to load: assets/images/AjSne/${imageName}`);
         galleryItem.style.opacity = '0.5';
         galleryItem.title = 'Image not found';
       };
-      
+
+      // Add click event to highlight image
+      galleryItem.addEventListener('click', () => {
+        // Remove highlight from all items
+        document.querySelectorAll('.gallery-item').forEach(item => item.classList.remove('highlighted'));
+        // Add highlight to clicked item
+        galleryItem.classList.add('highlighted');
+      });
+
       galleryItem.appendChild(img);
       col.appendChild(galleryItem);
       galleryGrid.appendChild(col);
@@ -115,4 +70,29 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   populateGallery();
+
+  // === LOVE LETTER TOGGLE ===
+  const loveLetterBtn = document.getElementById('loveLetterBtn');
+  if (loveLetterBtn) {
+    loveLetterBtn.addEventListener('click', () => {
+      $('#loveLetterModal').modal('toggle');
+    });
+  }
+
+  // === BACK BUTTON ===
+  const backBtn = document.querySelector('.back-btn');
+  if (backBtn) {
+    backBtn.addEventListener('click', () => {
+      window.location.href = 'index.html';
+    });
+  }
+
+  // === VIDEO AUTO-PLAY (if on video page) ===
+  const specialVideo = document.getElementById('specialVideo');
+  if (specialVideo) {
+    // Ensure video plays when page loads
+    specialVideo.play().catch(e => {
+      console.log('Video autoplay failed, user interaction required:', e);
+    });
+  }
 });
